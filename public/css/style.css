@@ -1,0 +1,158 @@
+#sample1_title {
+    color: red;
+}
+#sample2_title {
+    color: blue;
+}
+.container {
+    width: 540px;
+    margin: 20px auto;
+    border: 1px solid #cacaca;
+    border-radius: 10px;
+    padding: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px #bbbbbb;
+  }
+  .container h1 {
+    text-align: center;
+    color: rgb(72, 72, 220);
+    margin-bottom:50px ;
+  }
+  .item {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e8e8e8;
+  }
+  .item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  .item label {
+    width: 40%;
+  }
+  .item input,
+  .item textarea {
+    width: 55%;
+  }
+  .item input {
+    border: #cacaca 1px solid;
+    border-radius: 6px;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  .item textarea {
+    border: #cacaca 1px solid;
+    border-radius: 6px;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  .item button[type="submit"] {
+    background-color: transparent;
+    border: none;
+    display: block;
+    width: 140px;
+    height: 50px;
+    line-height: 50px;
+    background-color: rgb(72, 72, 220);
+    border: 1px solid rgb(72, 72, 220);
+    border-radius: 6px;
+    color: #fff;
+    text-align: center;
+    margin: 0 auto;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .5s;
+  }
+  .item button[type="submit"]:hover{
+    background-color: #fff;
+    color: rgb(72, 72, 220);
+  }
+  .error-message {
+    color: red  ;
+  }
+  .bbs_container {
+    width: 540px;
+    margin: 20px auto;
+    border: #bbbbbb 1px solid;
+    border-radius: 13px;
+    padding: 30px;
+    box-shadow: 0 0 10px #bbbbbb;
+  }
+  .bbs_container h2 {
+    color: rgb(72, 72, 220);
+    text-align: center;
+  }
+  label {
+    display: flex;
+    width: 100%;
+    margin: 24px 0;
+  }
+  label p {
+    width: 30%;
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  label .form-item {
+    width: 60%;
+  }
+  .bbs_container input,
+  .bbs_container textarea {
+    width: 90%;
+    padding: 10px;
+  }
+  .bbs_container button[type="submit"] {
+    background-color: transparent;
+    border: none;
+    display: block;
+    width: 140px;
+    height: 50px;
+    line-height: 50px;
+    background-color: rgb(72, 72, 220);
+    border: 1px solid rgb(72, 72, 220);
+    border-radius: 6px;
+    color: #fff;
+    text-align: center;
+    margin: 0 auto;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .5s;
+  }
+  .bbs_container button[type="submit"]:hover{
+    background-color: #fff;
+    color: rgb(72, 72, 220);
+  }
+  .read_container {
+    width: 540px;
+    margin: 60px auto 60px;
+  }
+  .read_container ul {
+    list-style: none;
+    margin: 20px 0;
+    border-bottom: 1px solid #bbbbbb;
+  }
+  .read_container ul li.title {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 12px;
+  }
+  .read_container ul li.content {
+    font-size: 18px;
+    margin: 12px;
+  }
+  .read_container ul li.edit {
+    font-size: 12px;
+    margin: 12px;
+    display: flex;
+  }
+  .read_container ul li.edit button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: blue;
+  }
+  .error {
+    color: red;
+  }
