@@ -40,7 +40,7 @@ class ContactController extends Controller
             'body' => 'required'
         ]);
 
-        // アクションのデータをとってくる
+        // アクションのデータをとってくる.
         $action = $request->input('action');
         // アクション以外の属性のデータをとる
         $content = $request->except('action');
